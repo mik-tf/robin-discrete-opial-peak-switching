@@ -1,0 +1,3 @@
+exact_switches_N3_to_30: 210 ties and attainments verified
+exact_identities_and_regression: PASS
+PASS verify_exact.py

@@ -1,0 +1,15 @@
+exact_switches_N3_to_30: 210 ties verified (0 mismatches)
+exact_rational_identities: PASS (H_diff and square_completion exact 0)
+lemma3_inversion_regression: PASS (u=(0,1,0,1,2,1) gives -8 == -8 with I=2)
+mpmath_dps40_spots: PASS (max path residual = 1.378e-40)
+  spot N=4 alpha=0.0 q=3.0 active=[3, 4] t=['0.666666666667', '1.0'] res=['2.3e-41', '0.0']
+  spot N=4 alpha=0.5 q=2.41421356237 active=[3] t=['0.390524291751'] res=['2.3e-41']
+  spot N=5 alpha=0.32333333 q=3.01307538894 active=[4] t=['0.504871422976'] res=['4.59e-41']
+  spot N=5 alpha=0.33333333 q=3.0 active=[3, 4] t=['0.333333333333', '0.5'] res=['2.3e-41', '0.0']
+  spot N=5 alpha=0.34333333 q=2.99445553553 active=[3] t=['0.329626748173'] res=['4.59e-41']
+  spot N=8 alpha=0.041666667 q=6.0 active=[6, 7] t=['0.666666666667', '0.8'] res=['9.18e-41', '1.38e-40']
+  spot N=8 alpha=0.2 q=5.0 active=[5, 6] t=['0.4', '0.5'] res=['0.0', '0.0']
+  spot N=8 alpha=0.5 q=4.6 active=[5] t=['0.266666666667'] res=['4.59e-41']
+adversarial_sequences: 6584 tested (max quotient / C_exact = 1.000000000000 <= 1)
+degenerate_N1_N2_N3_and_pinned_limits_N3_to_25: PASS
+PASS verify.py

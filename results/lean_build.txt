@@ -1,0 +1,139 @@
+181M	.lake/build
+0	.lake/packages
+⚠ [18250/18264] Replayed RobinOpial.Defs
+warning: RobinOpial/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18264] Ran RobinOpial.Defs:irArts
+warning: RobinOpial/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18264] Replayed RobinOpial.SignFolding
+warning: RobinOpial/SignFolding.lean:83:18: Variable name `hα` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hα
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RobinOpial/SignFolding.lean:106:18: Variable name `hα` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hα
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18254/18264] Replayed RobinOpial.PrefixInversion
+warning: RobinOpial/PrefixInversion.lean:63:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RobinOpial/PrefixInversion.lean:103:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RobinOpial/PrefixInversion.lean:105:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RobinOpial/PrefixInversion.lean:107:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RobinOpial/PrefixInversion.lean:156:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RobinOpial/PrefixInversion.lean:158:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: RobinOpial/PrefixInversion.lean:160:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [18260/18264] Replayed RobinOpial.Main
+warning: RobinOpial/Main.lean:129:69: Variable name `hmN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RobinOpial/Main.lean:166:69: Variable name `hmN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (18264 jobs).
+'RobinOpial.sign_folding_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinOpial.sign_folding_strict_on_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinOpial.prefix_sum_inversion_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinOpial.cauchy_square_completion_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinOpial.adjacent_peak_switch_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinOpial.switch_tie_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinOpial.non_integer_unique_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinOpial.universal_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinOpial.attaining_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "85ce696a1f764560bdf10a7dab6d75d99360bba8fc6a425c580dd89883675363",
+  "lines": 133,
+  "theorems": [
+    "RobinOpial.sign_folding_dominates",
+    "RobinOpial.sign_folding_strict_on_crossing",
+    "RobinOpial.prefix_sum_inversion_identity",
+    "RobinOpial.cauchy_square_completion_bound",
+    "RobinOpial.adjacent_peak_switch_identity",
+    "RobinOpial.switch_tie_exact",
+    "RobinOpial.non_integer_unique_peak",
+    "RobinOpial.universal_upper_bound",
+    "RobinOpial.attaining_equality"
+  ],
+  "modules": [
+    "RobinOpial"
+  ],
+  "axioms": {
+    "RobinOpial.sign_folding_dominates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinOpial.sign_folding_strict_on_crossing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinOpial.prefix_sum_inversion_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinOpial.cauchy_square_completion_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinOpial.adjacent_peak_switch_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinOpial.switch_tie_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinOpial.non_integer_unique_peak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinOpial.universal_upper_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinOpial.attaining_equality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

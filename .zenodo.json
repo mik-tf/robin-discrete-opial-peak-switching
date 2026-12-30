@@ -1,0 +1,31 @@
+{
+  "title": "Sharp Constant and Peak-Switching Cascade in the Robin-Penalized Discrete Opial Inequality",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/robin-discrete-opial-peak-switching",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For N &gt;= 3 and finite Robin boundary penalty alpha &gt;= 0, we determine the exact sharp discrete Opial constant C_N(alpha), prove that its unique root law steps sequentially through consecutive peaks without skipping any peak at explicit rational critical penalties alpha_j, and classify all attaining sequences up to scale.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "discrete Opial inequality",
+    "Robin boundary penalty",
+    "sharp constants",
+    "peak-switching cascade",
+    "extremal sequences",
+    "formal verification"
+  ],
+  "language": "eng"
+}

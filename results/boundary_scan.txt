@@ -1,0 +1,20 @@
+Boundary-Hypothesis Scan
+Paper: Sharp Constant and Peak-Switching Cascade in the Robin-Penalized Discrete Opial Inequality
+Date: 2026-12-30
+
+1. Theorem 1 (Exact Root Law and Monotone Interpolation)
+   - Hypothesis N >= 3: Verified against boundary N = 1 (C_1 = 0 for all alpha >= 0), N = 2 (C_2 = 1/2 for all alpha >= 0; two maximizers (0,1,2) and (0,1,0) tie at alpha = 0, unique (0,1,0) for alpha > 0), and N = 3 (no positive switch alpha_j > 0, unique peak m = 2 for all alpha > 0, q(alpha) -> 5/3 as alpha -> infinity).
+   - Hypothesis u_0 = 0, u != 0: Removing the anchor u_0 = 0 preserves quadratic homogeneity and individual edge folding, while breaking the anchored prefix normalization v_k = sum_{j<k} (p_j - d_j) and, at alpha = 0, destroying upper-bound control of the quotient (for instance, (T, T+1, ..., T+1) has E = 1 and R = T -> +infinity as T -> +infinity).
+   - Hypothesis finite alpha >= 0: Verified limiting pinned regime alpha -> +infinity gives q -> N/2 (even N) and q -> (N^2 + 1)/(2N) (odd N), checked numerically up to N = 25 (alpha = 10^12) and analytically. For negative penalties alpha < 0, since E(u) >= u_N^2 / N with equality on the linear ramp (and E(u) > 0 for nonzero pinned paths when N >= 2), the denominator E(u) + alpha u_N^2 vanishes along the ramp at alpha = -1/N, becomes indefinite for alpha < -1/N when N >= 2, and is negative definite on nonzero paths for alpha < -1 when N = 1.
+
+2. Theorem 2 (Exact Peak-Switching Cascade)
+   - Hypothesis N/2 < j <= N - 1: For j <= N/2, 2j - N <= 0 so alpha_j formula denominator vanishes or becomes non-positive (unattainable at finite alpha >= 0). For j = N, numerator N - N - 1 = -1 < 0 (unattainable).
+   - Non-integer q vs integer q = j: Checked both sides of critical switch alpha_3 = 1/3 at N = 5 (alpha = 97/300 -> m = 4; alpha = 103/300 -> m = 3; alpha = 1/3 -> m in {3, 4}).
+   - Exhaustive check of all 210 switch ties across N = 3..30: exact Fraction arithmetic and C99 exact rational certifier confirm min_m F_m(j; alpha_j) = 2 with active set {j, j+1} only.
+
+3. Theorem 3 (Complete Equality Characterization)
+   - Sign crossing and interior zero boundaries: Sign-folding lemma proves strict loss 4 a (q b - min(a, b)) > 0 on every sign crossing u_k u_{k+1} < 0 for q > 1; attaining sequences have strict same sign on 1 <= k <= N (since h > 0 implies t = h/(N - m + h) > 0 for all N >= 3 and finite alpha >= 0).
+   - Non-unimodal / skipped-descent boundaries: Prefix-sum inversion term -4 sum_{i<j} d_i p_j penalizes descents before rises. The regression vector u = (0,1,0,1,2,1) (I = 2, -8 = -8) confirms that equality in (9) alone does not force I = 0; while I = 0 alone permits flat steps such as (0,0,1), combining I = 0 with strictly positive complementary drops D/(N - m) > 0 (when m < N) forces the initial rising block. Additionally, a mixed suite of 6,584 quotient upper-bound checks (6,476 nonzero random draws plus 108 fixed multi-peak and sign-crossing adversarial cases) confirms R(u) <= C_N(alpha)(E(u) + alpha u_N^2).
+   - Endpoint m = N at alpha = 0: Handled separately in Theorem 3 (t = 1) and verified in Lean 4 (attaining_equality) and C99.
+
+Status: PASS
