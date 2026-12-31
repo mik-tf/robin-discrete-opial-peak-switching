@@ -2,7 +2,7 @@
 title: "Sharp Constant and Peak-Switching Cascade in the Robin-Penalized Discrete Opial Inequality"
 description: "For N >= 3 and finite Robin boundary penalty alpha >= 0, we determine the exact sharp discrete Opial constant C_N(alpha), prove that its unique root law steps sequentially through consecutive peaks without skipping any peak at explicit rational critical penalties alpha_j, and classify all attaining sequences up to scale."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -31,7 +31,7 @@ Setting $q = 2 C_N(\alpha)$ and $h(q,\alpha) = (q - 1)/(1 + \alpha q)$, we prove
 
 **MSC 2020.** 26D15 (primary); 39A12, 49J40 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822589](https://doi.org/10.5281/zenodo.25822589). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -362,7 +362,7 @@ The C99 certifier uses `-std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fm
 
 : Summary of formal Lean 4 verification, zero-libm C99 certification, and Python cross-checks.\label{tab:verification}
 
-`make check` updates stale or missing logs (a no-op when outputs are current), `make force-check` removes and regenerates all check logs from scratch, `make figures` redraws the figures, `make pdf` compiles the PDFs via `mdtexpdf`, `make lean` builds the Lean 4 project, and `make verify-sums` checks `results/SHA256SUMS`. The code and data are archived at https://github.com/mik-tf/robin-discrete-opial-peak-switching; the archived DOI is added in version 1.0.1.
+`make check` updates stale or missing logs (a no-op when outputs are current), `make force-check` removes and regenerates all check logs from scratch, `make figures` redraws the figures, `make pdf` compiles the PDFs via `mdtexpdf`, `make lean` builds the Lean 4 project, and `make verify-sums` checks `results/SHA256SUMS`. The code and data are archived at https://github.com/mik-tf/robin-discrete-opial-peak-switching (DOI: 10.5281/zenodo.25822589).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

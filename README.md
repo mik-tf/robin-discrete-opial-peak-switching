@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822589.svg)](https://doi.org/10.5281/zenodo.25822589)
+
+Archived at [doi:10.5281/zenodo.25822589](https://doi.org/10.5281/zenodo.25822589).
 
 For every integer $N \ge 3$ and finite Robin boundary penalty $\alpha \ge 0$, this paper determines the exact sharp constant $C_N(\alpha)$ in the discrete Opial inequality anchored at $u_0 = 0$ with denominator $\sum_{k=0}^{N-1} |u_{k+1} - u_k|^2 + \alpha u_N^2$, proves the complete non-skipping peak-switching cascade across rational critical penalties $\alpha_j$, and characterizes $|u|$ (or positive/negative scalings, with empty descent when $m = N$ at $\alpha = 0$) across all attaining sequences.
 
@@ -39,7 +43,7 @@ All 9 core theorems stated in `lean/Challenge.lean` (verified as a compact state
 
 ## Cite as
 
-Michaël Perreault, *Sharp Constant and Peak-Switching Cascade in the Robin-Penalized Discrete Opial Inequality*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Constant and Peak-Switching Cascade in the Robin-Penalized Discrete Opial Inequality*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

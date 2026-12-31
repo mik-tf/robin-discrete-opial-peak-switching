@@ -2,7 +2,7 @@
 title: "How a boundary spring flips the peak: an introduction to the Robin discrete Opial inequality"
 description: "A plain-language introduction to the sharp Robin-penalized discrete Opial inequality: tightening an endpoint spring forces the optimal mountain profile to step its summit leftwards one grid point at a time."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Discrete Opial inequality; boundary penalty; sharp constants; extremal sequences; peak switching.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822589](https://doi.org/10.5281/zenodo.25822589). This text is licensed under CC BY 4.0.*
 
 # A chain anchored at one end {#sec.chain}
 
